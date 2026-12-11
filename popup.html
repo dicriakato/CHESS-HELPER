@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      margin: 0;
+      width: 230px;
+      padding: 14px;
+      background: #16181d;
+      color: #e8eaed;
+      font: 13px/1.5 system-ui, sans-serif;
+    }
+    h1 { font-size: 13px; margin: 0 0 12px; color: #22c55e; text-transform: uppercase; letter-spacing: .5px; }
+    label { display: flex; align-items: center; gap: 7px; padding: 4px 0; cursor: pointer; }
+    input[type=checkbox] { accent-color: #22c55e; }
+    .cfg { margin-top: 12px; padding-top: 12px; border-top: 1px solid #2c3038; }
+    .cfg label { justify-content: space-between; }
+    input[type=range] { width: 100%; accent-color: #22c55e; }
+    .val { color: #9aa0a6; font-variant-numeric: tabular-nums; }
+    .hint { margin-top: 12px; font-size: 11px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>Chess Helper</h1>
+
+  <label><input type="checkbox" id="en"> Ativo</label>
+  <label><input type="checkbox" id="ar"> Mostrar seta</label>
+  <label><input type="checkbox" id="am"> Jogar sozinho</label>
+
+  <div class="cfg">
+    <label>Profundidade <span class="val" id="dv">5</span></label>
+    <input type="range" id="dep" min="2" max="6" step="1">
+
+    <label>Tempo (ms) <span class="val" id="tv">700</span></label>
+    <input type="range" id="tme" min="200" max="3000" step="100">
+  </div>
+
+  <div class="hint">Mais profundidade e tempo = mais forte, mas mais lento.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

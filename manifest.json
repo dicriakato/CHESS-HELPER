@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Venice Chess Helper",
+  "version": "1.5.0",
+  "description": "Le o tabuleiro do chess.com e mostra o melhor lance com seta e auto-jogada.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.chess.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.chess.com/*"],
+      "js": ["content.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Chess Helper"
+  }
+}
